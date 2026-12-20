@@ -26,7 +26,7 @@ Choose either method:
 ### Git
 
 ```bash
-git clone https://github.com/khusnajulidar/creative-design-game-development.git
+git clone https://github.com/pnata-edu/creative-design-game-development.git
 ```
 
 ### ZIP archive

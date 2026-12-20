@@ -8,7 +8,7 @@ This file records the approved baseline decisions for **Creative Design & Game D
 |---|---|
 | Package name | Creative Design & Game Development Studio |
 | Skill identifier | `creative-design-game-development` |
-| Repository | `khusnajulidar/creative-design-game-development` |
+| Repository | `pnata-edu/creative-design-game-development` |
 | Target initial version | `1.0.0` |
 | Repository visibility | Public |
 | Scope | Seven connected creative and technical disciplines |
