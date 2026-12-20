@@ -22,7 +22,7 @@ Skill ini adalah seperangkat instruksi kerja untuk membantu agen AI menangani tu
 
 Ikuti mekanisme instalasi yang didukung oleh platform/agen AI yang digunakan. Secara umum:
 
-1. Buka repositori: https://github.com/khusnajulidar/creative-design-game-development
+1. Buka repositori: https://github.com/pnata-edu/creative-design-game-development
 2. Pastikan agen/platform mendukung format skill yang digunakan.
 3. Ikuti petunjuk impor atau instalasi dari platform tersebut. Jangan menganggap menempelkan URL repositori otomatis memasang skill.
 4. Jika platform meminta folder atau berkas skill, berikan paket skill sesuai struktur repositori dan pastikan `SKILL.md` berada di lokasi yang dikenali.

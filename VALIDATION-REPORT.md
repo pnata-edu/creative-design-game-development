@@ -1,7 +1,7 @@
 # Validation Report
 
 **Package:** Creative Design & Game Development Studio  
-**Repository:** https://github.com/khusnajulidar/creative-design-game-development  
+**Repository:** https://github.com/pnata-edu/creative-design-game-development  
 **Branch reviewed:** main  
 **Review date:** 2026-11-29 (repository audit at `main` `4c2f045`); format validation run by the owner on 2026-11-28 and again on 2026-11-29 (final runtime ZIP); behavioral tests and Claude copy check recorded 2026-12-01  
 **Status:** Three governing Studio standards v2.0 committed; format validation passed locally and the skill is uploaded and active in Claude (both owner-reported); all eleven workflow scenarios passed once when the skill was named; automatic discovery, repeat runs in the owner's chats, other hosts, license, and release remain pending.
