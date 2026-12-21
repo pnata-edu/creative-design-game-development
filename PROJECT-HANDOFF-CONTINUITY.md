@@ -3,7 +3,7 @@
 > **Purpose:** This document is the handoff entry point for any AI agent, collaborator, or future session continuing the Creative Design & Game Development Studio project.
 >
 > **Record status:** Initial handoff record — created 2026-11-28; updated 2026-12-01 after the behavioral tests (audit completed 2026-11-29)  
-> **Repository:** `khusnajulidar/creative-design-game-development`  
+> **Repository:** `pnata-edu/creative-design-game-development`  
 > **Primary branch:** `main`  
 > **Project release status:** Unreleased  
 > **Important:** This record summarizes the known state at the dates above. Always inspect the live repository and verify current platform/tool state before acting.
@@ -131,7 +131,7 @@ Always check the live tree; this map is a guide, not proof that every path is pr
 | ZIP vs `main` parity (checked 2026-11-29) | Partial | The ZIP uploaded to Claude matched all 18 runtime files of `main` at `4c2f045`; it differed in README, CHANGELOG, USER-GUIDE, and VALIDATION-REPORT, and did not include this handoff file. Not compared with later commits |
 | Claude copy parity (checked 2026-12-01) | Complete for the runtime files | The copy active in the owner's account held 18 files, all identical to the runtime files of `main` at `6830d0e` (observed via the account sync, not the upload screen) |
 | Behavioral tests | Single-run coverage complete | All 11 USER-GUIDE §11 scenarios passed once with the skill named (Brief, QA, Handoff in the owner's chats; the other 8 by fresh agents); three with notes. Without naming the skill: no clear influence in the owner's test and 0 of 4 agent runs. See VALIDATION-REPORT "Behavioral test record" |
-| GitHub source | Present | Repository `khusnajulidar/creative-design-game-development`, branch `main` |
+| GitHub source | Present | Repository `pnata-edu/creative-design-game-development`, branch `main` |
 
 ### Validation command used by the user
 
@@ -220,7 +220,7 @@ A repository does **not** automatically give an agent access to the user's local
 
 Copy this prompt into a new AI agent/session:
 
-> You are continuing the existing **Creative Design & Game Development Studio** project. Repository: https://github.com/khusnajulidar/creative-design-game-development
+> You are continuing the existing **Creative Design & Game Development Studio** project. Repository: https://github.com/pnata-edu/creative-design-game-development
 >
 > First read `PROJECT-HANDOFF-CONTINUITY.md`, then inspect the current `main` branch. Read `SKILL.md` and the three governing Studio standards: `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, and `WORKFLOW-QA-TEMPLATES-v2.0.md`.
 >
